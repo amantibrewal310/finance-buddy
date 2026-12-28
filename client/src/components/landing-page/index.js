@@ -34,16 +34,6 @@ const LandingPage = () => {
                     <div className="logo">
                         <h3>FinBuddy</h3>
                     </div>
-                    <div className="contact-info">
-                        <p className="contact" >
-                            <i className="fa fa-phone" style={{ 'color': 'green' }}></i>
-                            6299286051
-                        </p>
-                        <p className="contact">
-                            <i className="fa fa-envelope" style={{ 'color': 'grey' }}></i>
-                            help.fin@gmail.com
-                        </p>
-                    </div>
                 </div>
                 <div className="social-media-icons">
                     <a href="#" target="new">
