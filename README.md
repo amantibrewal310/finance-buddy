@@ -8,6 +8,14 @@ This webapp is Best-fit for learners who do not have any experience in field of 
 ---
 # **Demo Video Link:**
 ---https://drive.google.com/file/d/19H9lVM839RjGjsgoQGTPgFyk0MdjO-V9/view?usp=sharing
+## Launch video
+
+[![FinBuddy launch video poster](docs/launch.jpg)](https://github.com/amantibrewal310/finance-buddy/releases/download/launch-video/finance-buddy-launch.mp4)
+
+[From zero to hero in 24 seconds.](https://github.com/amantibrewal310/finance-buddy/releases/download/launch-video/finance-buddy-launch.mp4)
+The screens are recreated from this repo's code with placeholder data. Music is "Happy Beats /
+Business Moves Vol. 1" by Sascha Ende ([ende.app](https://ende.app/en)), CC BY 4.0.
+
 # **Presentation Link:**
 --- https://drive.google.com/file/d/1oXdcmgDxL8RRfAg3LmNRlZ1ay2dF2PXr/view?usp=sharing
 # **Table of Contents:**
